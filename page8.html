@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenBite</title>
+    <link rel="stylesheet" href="./style/page8.css">
+    <link rel="icon" type="Image/jpeg" href="icon.jpg">
+</head>
+<body>
+    <nav>
+    <img id="pic1" src="WhatsApp%20Image%202025-09-06%20at%2009.42.38_2c8e74d1.jpg"  alt="My Picture">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>  
+      <li><a href="page2.html">About</a></li>
+      <li class="dropdown">
+      <a href="page3.html">Services</a>
+        <ul class="dropdown-content">
+          <li><a href="page4.html">Health</a></li>
+          <li><a href="page5.html">Beauty</a></li>
+          <li><a href="page6.html">Fitness</a></li>
+          <li><a href="page7.html">Personal Growth</a></li>
+        </ul>
+      </li>
+      <li><a href="#contactus">Contact Us</a></li>
+    </ul>
+  </nav>
+  <br>
+  <br>
+  <h2 id="msg">We love hearing from you — questions or feedback. Drop us a message and we'll reply within 1–2 business days.</h2>
+  <div class="contact-wrapper">
+  <div class="container">
+    <div class="header">
+      <img src="contact2.jpg" alt="Green Bite Banner"> 
+    </div>
+    <form id="contactForm">
+      <label>
+        Enter your name:
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+      </label>
+      <label>
+        Enter email:
+        <input type="email" id="email" name="email" placeholder="abcd@gmail.com" required>
+      </label>
+      <label>
+        Message:
+        <textarea id="message" name="message" placeholder="Type your message..." required></textarea>
+      </label>
+      <button type="submit" class="btn">Send</button>
+    </form>
+    <div id="toast">Message sent successfully.</div>
+  </div>
+  </div>
+  <script src="./script/contact.js"></script>
+</body>
+</html>

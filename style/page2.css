@@ -1,0 +1,209 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 15px 50px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000000;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  display: block;
+  margin-top: 5px;
+  right: 0;
+  background: #00c3ff;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #00c3ff;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+  left: 0;
+  background: #00c3ff;
+}
+.logo {
+  color: #000000;
+  font-size: 22px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif ;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.dropdown {
+  display: inline-block;
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #ffffff;
+  min-width: 100px;
+  border-radius: 8px;
+  top: 100%;
+  left: 0;
+  z-index: 1000;
+  margin: 0;
+  padding: 0;
+}
+.dropdown-content a {
+  display: block;
+  color: #000000;
+  text-decoration: none;
+  padding: 10px 15px;
+}
+
+.dropdown-content a:hover {
+  background-color: #00c3ff;
+  color: #000000;
+  border-radius: 6px;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.dropdown-content li{
+    display:block;
+}
+#pic1 {
+  width: 250px;
+  height: auto;
+}
+#ourstory{
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(17, 109, 17);
+}
+#pic3{
+    width: 300px;
+    height: 250px;
+    float: left;
+    margin: 10px;
+    border: #000000;
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+#pic3:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+#story{
+    font-size: 25px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.card1{   
+  height: auto;              
+  border-radius: 15px;          
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15); 
+  background-color: #fff;
+  margin: 20px;
+  transition: transform 0.3s, box-shadow 0.3s; 
+}
+.card2{ 
+  height: auto;              
+  border-radius: 15px;          
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15); 
+  background-color: #fff;
+  margin: 20px;
+  transition: transform 0.3s, box-shadow 0.3s; 
+}
+#purpose{
+    font-size: 25px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#picpurpose{
+    width: 300px;
+    height: 200px;
+    float: right;
+    margin: 10px;
+    border: #000000;
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+#picpurpose:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+#ourpurpose{
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(17, 109, 17);
+}
+#mandv{
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(17, 109, 17);
+}
+.card-container {
+  display: flex;
+  justify-content: center; 
+  gap: 30px;              
+  flex-wrap: wrap;       
+  margin: 50px 0;
+}
+.card3 {
+  flex: 1;              
+  min-width: 280px;       
+  max-width: 400px;       
+  background-color: #f9f9f9;
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  text-align: center;
+  font-family: Arial, sans-serif;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card3:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.card3 h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #4CAF50;
+}
+
+.card3 p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #555;
+}
+#p2l1{
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    color: #000000;
+}
+body {
+  background: #f5f6fa;
+  color: #333;
+  line-height: 1.6;
+}
